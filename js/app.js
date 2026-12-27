@@ -100,7 +100,7 @@ function home(app) {
     el('section', { class: 'hero' }, heroArt(), el('span', { class: 'kicker' }, 'جامعة بوليتكنك فلسطين'), el('h1', {}, 'مِسمَع — المصطلحات الطبية'), el('p', {}, 'تعلّم مصطلحات كتاب Medical Terminology: A Short Course (Chabner) بالصوت والصورة والاختبارات التفاعلية — بلا حساب وبلا اتصال بعد التحميل الأول.'),
       el('div', { class: 'row', style: 'margin-top:14px' }, el('a', { class: 'btn pri', href: '#/library' }, 'ابدأ المذاكرة'), el('a', { class: 'btn', href: '#/tests' }, 'اختبر نفسك'))));
   if (S.session) app.append(el('div', { class: 'card', style: 'margin-top:14px' }, el('div', { class: 'row' }, el('div', {}, el('b', {}, 'لديك اختبار لم يكتمل'), el('div', { class: 'muted' }, `${S.session.title} — السؤال ${S.session.i + 1} من ${S.session.qs.length}`)), el('span', { class: 'sp' }), el('a', { class: 'btn pri', href: '#/quiz' }, 'متابعة'), el('button', { class: 'btn', onclick: () => { S.session = null; save(); go(); } }, 'إلغاء'))));
-  app.append(el('h2', {}, 'المحتوى'), el('div', { class: 'grid g3' }, stat(D.terms.length, 'مدخل في المفردات'), stat(abbrN, 'اختصارًا طبيًا'), stat(diaN, 'تسمية على 6 رسومات'), stat(4, 'أصوات عصبية')));
+  app.append(el('h2', {}, 'المحتوى'), el('div', { class: 'grid cols-4' }, stat(D.terms.length, 'مدخل في المفردات'), stat(abbrN, 'اختصارًا طبيًا'), stat(diaN, 'تسمية على 6 رسومات'), stat(4, 'أصوات عصبية')));
   const dueM = Object.values(S.mistakes).filter(m => !m.locked).length;
   app.append(el('h2', {}, 'الفصول'), el('div', { class: 'grid g2' }, D.chapters.filter(c => /^ch/.test(c.id)).map(c => { const n = D.terms.filter(t => t.chapters.includes(c.id)).length; return el('a', { class: 'card chap', href: '#/library?' + c.id }, el('span', { class: 'num' }, String(c.order)), el('div', { class: 'ct' }, el('b', {}, c.titleAr), el('div', { class: 'en muted' }, c.titleEn), el('div', { class: 'muted meta' }, el('span', {}, 'صفحات PDF ', el('bdi', { dir: 'ltr' }, c.pdfPages)), el('span', {}, el('bdi', { dir: 'ltr' }, String(n)), ' مدخل')))); })));
   if (dueM) app.append(el('p', {}, el('a', { class: 'btn', href: '#/mistakes' }, `راجع أخطاءك (${dueM})`)));
@@ -154,7 +154,7 @@ function tests(app) {
   const dchips = el('div', { class: 'row' }, D.diagrams.map(d => el('button', { class: 'chip' + (cfg.dia.has(d.id) ? ' on' : ''), onclick: e => { cfg.dia.has(d.id) ? cfg.dia.delete(d.id) : cfg.dia.add(d.id); e.target.classList.toggle('on'); } }, d.nameAr)));
   app.append(el('div', { class: 'card', style: 'margin-top:12px' }, el('div', { class: 'row' }, el('b', {}, 'عدد الأسئلة'), nSel), el('div', { class: 'muted', style: 'margin:10px 0 6px' }, 'الأجهزة لاختبارات الصور (بدون اختيار = الكل):'), dchips));
   const mk = (k, desc) => el('button', { class: 'card', style: 'text-align:start;cursor:pointer;font:inherit;color:inherit', onclick: () => startQuiz(k) }, el('b', {}, TESTS[k]), el('div', { class: 'muted' }, desc));
-  app.append(el('h2', {}, 'المصطلحات والصور'), el('div', { class: 'grid g2' },
+  app.append(el('h2', {}, 'المصطلحات والصور'), el('div', { class: 'grid cols-2' },
     mk('listen', 'اسمع النطق واختر المصطلح الصحيح'), mk('imgmcq', 'رقم على رسم غير مسمّى — اختر الاسم (تكبير وتحريك)'),
     mk('imgwrite', 'اكتب اسم التركيب المرقّم'), mk('label', 'اضغط على التركيب المطلوب في الرسم')),
     el('h2', {}, 'الاختصارات (75)'), el('div', { class: 'grid g2' },
@@ -303,8 +303,8 @@ function progress(app) {
 /* ---------- settings ---------- */
 function settings(app) {
   app.append(el('h1', {}, 'الإعدادات'), el('h2', {}, 'الصوت'));
-  const box = el('div', { class: 'grid g2' });
-  const paint = () => box.replaceChildren(...VOICES.map(v => el('div', { class: 'card row' }, el('label', { class: 'row', style: 'flex:1;cursor:pointer' }, el('input', { type: 'radio', name: 'v', checked: S.voice === v.id, onchange: () => { S.voice = v.id; save(); } }), el('span', {}, v.ar), el('small', { class: 'en muted' }, v.en)), el('button', { class: 'play', type: 'button', 'aria-label': 'تجربة الصوت', onclick: () => { player.src = `assets/audio/${v.id}/cephalic.mp3`; player.play().catch(() => { }); } }, '▶'))));
+  const box = el('div', { class: 'grid cols-2' });
+  const paint = () => box.replaceChildren(...VOICES.map(v => el('div', { class: 'card row voice-card' }, el('label', { class: 'row', style: 'flex:1;cursor:pointer;min-width:0' }, el('input', { type: 'radio', name: 'v', checked: S.voice === v.id, onchange: () => { S.voice = v.id; save(); } }), el('div', { class: 'v-lbl' }, el('span', {}, v.ar), el('small', { class: 'en muted' }, v.en))), el('button', { class: 'play', type: 'button', 'aria-label': 'تجربة الصوت', onclick: () => { player.src = `assets/audio/${v.id}/cephalic.mp3`; player.play().catch(() => { }); } }, '▶'))));
   paint();
   app.append(box, el('h2', {}, 'المظهر'), el('div', { class: 'row' }, ['light', 'dark'].map(t => el('button', { class: 'chip' + (S.theme === t ? ' on' : ''), onclick: () => { S.theme = t; save(); applyTheme(); go(); } }, t === 'light' ? 'فاتح' : 'داكن'))),
     el('h2', {}, 'البيانات'), el('p', { class: 'muted' }, 'التقدم محفوظ في هذا المتصفح فقط. لا حسابات ولا إرسال بيانات.'), el('button', { class: 'btn', onclick: () => { if (confirm('حذف كل التقدم والأخطاء؟')) { localStorage.removeItem(KEY); S = defState(); applyTheme(); toast('تم الحذف'); go(); } } }, 'إعادة ضبط التقدم'),
