@@ -65,11 +65,20 @@ async function load() {
 }
 
 /* ---------- router ---------- */
-const NAV = [['home', '🏠', 'الرئيسية'], ['library', '📚', 'المفردات'], ['tests', '🎯', 'الاختبارات'], ['mistakes', '🧩', 'الأخطاء'], ['progress', '📈', 'تقدّمي'], ['settings', '⚙️', 'الإعدادات']];
+const IC = {
+  home: '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  library: '<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
+  tests: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+  mistakes: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+  progress: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+};
+const icon = n => { const s = el('span', { class: 'ic', 'aria-hidden': 'true' }); s.innerHTML = `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${IC[n]}</svg>`; return s; };
+const NAV = [['home', 'الرئيسية'], ['library', 'المفردات'], ['tests', 'الاختبارات'], ['mistakes', 'الأخطاء'], ['progress', 'تقدّمي'], ['settings', 'الإعدادات']];
 let route = 'home';
 function paintNav() {
   for (const id of ['nav', 'tabbar']) {
-    const n = $('#' + id); n.replaceChildren(...NAV.map(([r, ic, t]) => el('a', { href: '#/' + r, class: route === r || (r === 'tests' && route === 'quiz') ? 'on' : '' }, el('span', {}, ic), t)));
+    const n = $('#' + id); n.replaceChildren(...NAV.map(([r, t]) => el('a', { href: '#/' + r, class: route === r || (r === 'tests' && route === 'quiz') ? 'on' : '' }, icon(r), el('span', { class: 'lbl' }, t))));
   }
 }
 function go() {
@@ -84,15 +93,16 @@ addEventListener('hashchange', go);
 
 /* ---------- views ---------- */
 function stat(n, t) { return el('div', { class: 'card stat' }, el('b', {}, String(n)), el('span', {}, t)); }
+function heroArt() { const d = el('div', { class: 'hero-art', 'aria-hidden': 'true' }); d.innerHTML = '<svg viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 60h50l14-38 22 80 20-62 12 20h26l10-14 10 14h56"/></svg>'; return d; }
 function home(app) {
   const abbrN = D.abbrs.length, diaN = D.diagrams.reduce((a, d) => a + d.items.length, 0);
   app.append(
-    el('section', { class: 'hero' }, el('h1', {}, 'مِسمَع — المصطلحات الطبية'), el('p', {}, 'تعلّم مصطلحات كتاب Medical Terminology: A Short Course (Chabner) بالصوت والصورة والاختبارات التفاعلية — بلا حساب وبلا اتصال بعد التحميل الأول.'),
+    el('section', { class: 'hero' }, heroArt(), el('span', { class: 'kicker' }, 'جامعة بوليتكنك فلسطين'), el('h1', {}, 'مِسمَع — المصطلحات الطبية'), el('p', {}, 'تعلّم مصطلحات كتاب Medical Terminology: A Short Course (Chabner) بالصوت والصورة والاختبارات التفاعلية — بلا حساب وبلا اتصال بعد التحميل الأول.'),
       el('div', { class: 'row', style: 'margin-top:14px' }, el('a', { class: 'btn pri', href: '#/library' }, 'ابدأ المذاكرة'), el('a', { class: 'btn', href: '#/tests' }, 'اختبر نفسك'))));
   if (S.session) app.append(el('div', { class: 'card', style: 'margin-top:14px' }, el('div', { class: 'row' }, el('div', {}, el('b', {}, 'لديك اختبار لم يكتمل'), el('div', { class: 'muted' }, `${S.session.title} — السؤال ${S.session.i + 1} من ${S.session.qs.length}`)), el('span', { class: 'sp' }), el('a', { class: 'btn pri', href: '#/quiz' }, 'متابعة'), el('button', { class: 'btn', onclick: () => { S.session = null; save(); go(); } }, 'إلغاء'))));
   app.append(el('h2', {}, 'المحتوى'), el('div', { class: 'grid g3' }, stat(D.terms.length, 'مدخل في المفردات'), stat(abbrN, 'اختصارًا طبيًا'), stat(diaN, 'تسمية على 6 رسومات'), stat(4, 'أصوات عصبية')));
   const dueM = Object.values(S.mistakes).filter(m => !m.locked).length;
-  app.append(el('h2', {}, 'الفصول'), el('div', { class: 'grid g2' }, D.chapters.filter(c => /^ch/.test(c.id)).map(c => { const n = D.terms.filter(t => t.chapters.includes(c.id)).length; return el('a', { class: 'card', style: 'text-decoration:none;color:inherit', href: '#/library?' + c.id }, el('b', {}, c.titleAr), el('div', { class: 'en muted' }, c.titleEn), el('div', { class: 'muted' }, 'صفحات PDF ', el('span', { dir: 'ltr' }, c.pdfPages), ' · ', el('span', { dir: 'ltr' }, String(n)), ' مدخل')); })));
+  app.append(el('h2', {}, 'الفصول'), el('div', { class: 'grid g2' }, D.chapters.filter(c => /^ch/.test(c.id)).map(c => { const n = D.terms.filter(t => t.chapters.includes(c.id)).length; return el('a', { class: 'card chap', href: '#/library?' + c.id }, el('span', { class: 'num' }, String(c.order)), el('div', { class: 'ct' }, el('b', {}, c.titleAr), el('div', { class: 'en muted' }, c.titleEn), el('div', { class: 'muted' }, 'صفحات PDF ', el('span', { dir: 'ltr' }, c.pdfPages), ' · ', el('span', { dir: 'ltr' }, String(n)), ' مدخل'))); })));
   if (dueM) app.append(el('p', {}, el('a', { class: 'btn', href: '#/mistakes' }, `راجع أخطاءك (${dueM})`)));
   const notes = D.notes;
   if (notes.length) app.append(el('h2', {}, 'ملاحظات الطلبة (بخط اليد في الكتاب)'), ...notes.map(n => el('details', { class: 'card', style: 'margin-bottom:8px' }, el('summary', {}, el('b', {}, n.titleAr), ` — ص ${n.pdfPage}`), (n.items || []).map(i => el('p', {}, i.ar, i.example ? el('span', { class: 'en muted', style: 'display:block' }, i.example) : null)))));
@@ -128,7 +138,7 @@ function termCard(t) {
   const mean = el('div', { class: 'mean' + (hide ? ' hidden-mean' : ''), title: hide ? 'اضغط للإظهار' : '', onclick: e => e.currentTarget.classList.remove('hidden-mean') },
     el('div', { class: 'en' }, t.meaningEn), el('div', {}, t.meaningAr));
   const exs = (t.examples && t.examples.length ? t.examples : (t.example ? [{ term: t.example, meaningEn: t.exampleMeaningEn, meaningAr: t.exampleMeaningAr, audioId: null }] : []));
-  return el('article', { class: 'card term' },
+  return el('article', { class: 'card term cat-' + t.category },
     el('div', { class: 'row' }, el('span', { class: 't' }, t.term), el('span', { class: 'sp' }), playBtn(t.audioId)),
     el('div', { class: 'row' }, el('span', { class: 'tag' }, CAT_AR[t.category] || t.category), el('span', { class: 'tag' }, 'ص ' + (t.pdfPages || []).join('، ')), el('span', { class: 'tag' }, t.chapters.map(c => c.replace('ch', 'ف')).join(' · '))),
     mean, t.breakdown ? el('div', { class: 'en muted' }, t.breakdown) : null,
