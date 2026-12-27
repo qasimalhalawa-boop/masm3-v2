@@ -63,7 +63,7 @@ input[type=search]{width:100%}
  .main{padding-bottom:96px}
  .tabbar{display:flex;position:fixed;bottom:0;inset-inline:0;background:var(--ink);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:20;justify-content:space-around}
  .tabbar a{color:#cdd3f5;text-decoration:none;font-size:.7rem;display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 6px;border-radius:10px;min-width:48px}
- .tabbar a span{font-size:1.2rem}.tabbar a.on{color:var(--saffron)}
+.tabbar a.on{color:var(--saffron)}
  h1{font-size:1.5rem}.hero{padding:22px}.hero h1{font-size:1.6rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
