@@ -1,91 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0" />
-  <title>مِسمَع | Masm3 — منصة المصطلحات الطبية</title>
-  <meta name="description" content="منصة مِسمَع التعليمية التفاعلية لدراسة مادة المصطلحات الطبية لطلبة كلية الطب والعلوم الصحية في جامعة بوليتكنك فلسطين، بالاعتماد على كتاب Davi-Ellen Chabner." />
-  <meta name="theme-color" content="#0B2545" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="مِسمَع | Masm3" />
-  <link rel="manifest" href="manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
-  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مِسمَع | Masm3 — الإصدار الجديد</title>
+<meta name="description" content="منصة تفاعلية لتعلّم المصطلحات الطبية لطلبة جامعة بوليتكنك فلسطين">
+<meta name="theme-color" content="#1b2340">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <div id="app" class="app-shell">
-    <!-- Top Header -->
-    <header class="topbar" id="topbar">
-      <div class="topbar-inner">
-        <button class="brand-btn" data-nav="home" aria-label="العودة للرئيسية">
-          <img src="assets/icons/logo.svg" alt="شعار مِسمَع" class="brand-logo" />
-          <div class="brand-text">
-            <span class="brand-ar">مِسمَع</span>
-            <span class="brand-sep" aria-hidden="true">|</span>
-            <span class="brand-en" dir="ltr">Masm3</span>
-          </div>
-        </button>
-
-        <div class="topbar-actions">
-          <button id="voiceQuickBtn" class="pill-btn" data-nav="settings" title="تغيير الصوت واللهجة">
-            <span class="voice-dot" aria-hidden="true"></span>
-            <span id="voiceQuickLabel" dir="ltr">US · M</span>
-          </button>
-          <button id="themeToggleBtn" class="icon-btn" aria-label="تبديل الوضع الداكن/الفاتح" title="تبديل المظهر">
-            <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-            <svg id="themeIconMoon" class="hidden" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-          </button>
-          <button id="homeNavBtn" class="icon-btn hidden" data-nav="home" aria-label="القائمة الرئيسية" title="الرئيسية">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <!-- Main Content Outlet -->
-    <main id="mainContent" class="main-content" role="main">
-      <div class="loading-state">
-        <div class="spinner" aria-hidden="true"></div>
-        <p>جارٍ تحميل بيانات المقرر الطبي...</p>
-      </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="app-footer">
-      <p>
-        <strong>مِسمَع | Masm3</strong> — جامعة بوليتكنك فلسطين، كلية الطب والعلوم الصحية
-      </p>
-      <p class="footer-sub">
-        المصدر المعتمد: <span dir="ltr">Medical Terminology: A Short Course, 8th Edition — Davi-Ellen Chabner</span> · يعمل محلياً دون حساب أو مفتاح API
-      </p>
-    </footer>
-  </div>
-
-  <!-- Toast Container -->
-  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
-
-  <!-- Confirmation Modal -->
-  <div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
-    <div class="modal-card">
-      <h3 id="confirmTitle">تأكيد الإجراء</h3>
-      <p id="confirmMessage"></p>
-      <div class="modal-actions">
-        <button id="confirmCancelBtn" class="btn btn-ghost">إلغاء</button>
-        <button id="confirmOkBtn" class="btn btn-danger">تأكيد</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Scripts (ordered cleanly, modular, zero build step required for GitHub Pages) -->
-  <script src="js/store.js"></script>
-  <script src="js/audio.js"></script>
-  <script src="js/diagrams.js"></script>
-  <script src="js/quizzes.js"></script>
-  <script src="js/app.js"></script>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="brand" href="#/home"><img src="assets/icons/logo.svg" alt="" width="40" height="40"><span><b>مِسمَع</b><small dir="ltr">Masm3 · v2</small></span></a>
+    <nav id="nav"></nav>
+    <div class="side-foot">جامعة بوليتكنك فلسطين<br>كلية الطب والعلوم الصحية</div>
+  </aside>
+  <main id="app" class="main" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar"></nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>يتطلب الموقع تفعيل JavaScript.</noscript>
+<script src="js/app.js"></script>
 </body>
 </html>
