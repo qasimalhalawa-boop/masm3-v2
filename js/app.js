@@ -102,10 +102,10 @@ function home(app) {
   if (S.session) app.append(el('div', { class: 'card', style: 'margin-top:14px' }, el('div', { class: 'row' }, el('div', {}, el('b', {}, 'لديك اختبار لم يكتمل'), el('div', { class: 'muted' }, `${S.session.title} — السؤال ${S.session.i + 1} من ${S.session.qs.length}`)), el('span', { class: 'sp' }), el('a', { class: 'btn pri', href: '#/quiz' }, 'متابعة'), el('button', { class: 'btn', onclick: () => { S.session = null; save(); go(); } }, 'إلغاء'))));
   app.append(el('h2', {}, 'المحتوى'), el('div', { class: 'grid g3' }, stat(D.terms.length, 'مدخل في المفردات'), stat(abbrN, 'اختصارًا طبيًا'), stat(diaN, 'تسمية على 6 رسومات'), stat(4, 'أصوات عصبية')));
   const dueM = Object.values(S.mistakes).filter(m => !m.locked).length;
-  app.append(el('h2', {}, 'الفصول'), el('div', { class: 'grid g2' }, D.chapters.filter(c => /^ch/.test(c.id)).map(c => { const n = D.terms.filter(t => t.chapters.includes(c.id)).length; return el('a', { class: 'card chap', href: '#/library?' + c.id }, el('span', { class: 'num' }, String(c.order)), el('div', { class: 'ct' }, el('b', {}, c.titleAr), el('div', { class: 'en muted' }, c.titleEn), el('div', { class: 'muted' }, 'صفحات PDF ', el('span', { dir: 'ltr' }, c.pdfPages), ' · ', el('span', { dir: 'ltr' }, String(n)), ' مدخل'))); })));
+  app.append(el('h2', {}, 'الفصول'), el('div', { class: 'grid g2' }, D.chapters.filter(c => /^ch/.test(c.id)).map(c => { const n = D.terms.filter(t => t.chapters.includes(c.id)).length; return el('a', { class: 'card chap', href: '#/library?' + c.id }, el('span', { class: 'num' }, String(c.order)), el('div', { class: 'ct' }, el('b', {}, c.titleAr), el('div', { class: 'en muted' }, c.titleEn), el('div', { class: 'muted meta' }, el('span', {}, 'صفحات PDF ', el('bdi', { dir: 'ltr' }, c.pdfPages)), el('span', {}, el('bdi', { dir: 'ltr' }, String(n)), ' مدخل')))); })));
   if (dueM) app.append(el('p', {}, el('a', { class: 'btn', href: '#/mistakes' }, `راجع أخطاءك (${dueM})`)));
   const notes = D.notes;
-  if (notes.length) app.append(el('h2', {}, 'ملاحظات الطلبة (بخط اليد في الكتاب)'), ...notes.map(n => el('details', { class: 'card', style: 'margin-bottom:8px' }, el('summary', {}, el('b', {}, n.titleAr), ` — ص ${n.pdfPage}`), (n.items || []).map(i => el('p', {}, i.ar, i.example ? el('span', { class: 'en muted', style: 'display:block' }, i.example) : null)))));
+  if (notes.length) app.append(el('h2', {}, 'ملاحظات الطلبة (بخط اليد في الكتاب)'), ...notes.map(n => el('details', { class: 'card', style: 'margin-bottom:8px' }, el('summary', {}, el('b', {}, n.titleAr), (/ص\s*\d/.test(n.titleAr) ? '' : ` — ص ${n.pdfPage}`)), (n.items || []).map(i => el('p', {}, i.ar, i.example ? el('span', { class: 'en muted', style: 'display:block' }, i.example) : null)))));
 }
 
 /* Library */
@@ -204,7 +204,7 @@ function startQuiz(type) {
 function stage(q, onClickPct) {
   const d = D.diagrams.find(x => x.id === q.dia);
   const inner = el('div', { class: 'inner' }, el('img', { src: d.unlabeledImg, alt: `رسم ${d.nameAr} بدون تسميات`, width: d.width, height: d.height, draggable: 'false' }));
-  const box = el('div', { class: 'stage', style: `aspect-ratio:${d.width}/${d.height}` }, inner);
+  const box = el('div', { class: 'stage', style: `aspect-ratio:${d.width}/${d.height};width:min(100%,calc(56vh * ${d.width / d.height}))` }, inner);
   let sc = 1, tx = 0, ty = 0;
   const apply = () => { const w = box.clientWidth, h = box.clientHeight; sc = Math.min(6, Math.max(1, sc)); tx = Math.min(0, Math.max(w - w * sc, tx)); ty = Math.min(0, Math.max(h - h * sc, ty)); inner.style.transform = `translate(${tx}px,${ty}px) scale(${sc})`; };
   const zoomAt = (f, cx, cy) => { const ns = Math.min(6, Math.max(1, sc * f)); tx = cx - (cx - tx) * ns / sc; ty = cy - (cy - ty) * ns / sc; sc = ns; apply(); };
@@ -236,8 +236,8 @@ function quiz(app) {
   if (!s) { app.append(el('h1', {}, 'لا يوجد اختبار نشط'), el('a', { class: 'btn pri', href: '#/tests' }, 'اختر اختبارًا')); return; }
   if (s.i >= s.qs.length) return finish(app, s);
   const q = s.qs[s.i];
-  app.append(el('div', { class: 'q-head' }, el('b', {}, s.title), el('span', { class: 'sp' }), el('span', { class: 'tag' }, `${s.i + 1} / ${s.qs.length}`), el('span', { class: 'tag' }, `✓ ${s.score}`), el('a', { class: 'btn sm', href: '#/tests' }, 'خروج وحفظ')),
-    el('div', { class: 'bar' }, el('i', { style: `width:${s.i / s.qs.length * 100}%` })));
+  app.append(el('div', { class: 'q-head' }, el('b', {}, s.title), el('span', { class: 'sp' }), el('span', { class: 'tag', dir: 'ltr' }, `${s.i + 1} / ${s.qs.length}`), el('span', { class: 'tag' }, `✓ ${s.score}`), el('a', { class: 'btn sm', href: '#/tests' }, 'خروج وحفظ')),
+    el('div', { class: 'bar' }, el('i', { style: `width:${Math.max(3, s.i / s.qs.length * 100)}%` })));
   const card = el('div', { class: 'card', style: 'margin-top:14px' }); app.append(card);
   let done = false;
   const fbBox = el('div');
@@ -306,7 +306,7 @@ function settings(app) {
   const box = el('div', { class: 'grid g2' });
   const paint = () => box.replaceChildren(...VOICES.map(v => el('div', { class: 'card row' }, el('label', { class: 'row', style: 'flex:1;cursor:pointer' }, el('input', { type: 'radio', name: 'v', checked: S.voice === v.id, onchange: () => { S.voice = v.id; save(); } }), el('span', {}, v.ar), el('small', { class: 'en muted' }, v.en)), el('button', { class: 'play', type: 'button', 'aria-label': 'تجربة الصوت', onclick: () => { player.src = `assets/audio/${v.id}/cephalic.mp3`; player.play().catch(() => { }); } }, '▶'))));
   paint();
-  app.append(box, el('h2', {}, 'المظهر'), el('div', { class: 'row' }, ['light', 'dark'].map(t => el('button', { class: 'chip' + (S.theme === t ? ' on' : ''), onclick: () => { S.theme = t; save(); applyTheme(); go(); } }, t === 'light' ? '☀️ فاتح' : '🌙 داكن'))),
+  app.append(box, el('h2', {}, 'المظهر'), el('div', { class: 'row' }, ['light', 'dark'].map(t => el('button', { class: 'chip' + (S.theme === t ? ' on' : ''), onclick: () => { S.theme = t; save(); applyTheme(); go(); } }, t === 'light' ? 'فاتح' : 'داكن'))),
     el('h2', {}, 'البيانات'), el('p', { class: 'muted' }, 'التقدم محفوظ في هذا المتصفح فقط. لا حسابات ولا إرسال بيانات.'), el('button', { class: 'btn', onclick: () => { if (confirm('حذف كل التقدم والأخطاء؟')) { localStorage.removeItem(KEY); S = defState(); applyTheme(); toast('تم الحذف'); go(); } } }, 'إعادة ضبط التقدم'),
     el('h2', {}, 'عن الموقع'), el('p', { class: 'muted' }, 'مرجع المحتوى: Medical Terminology: A Short Course (Chabner, الطبعة الثامنة) — الفصول 1–5 ورسومات الأجهزة والاختصارات. أرقام الصفحات هي أرقام صفحات ملف PDF. الكتاب الأصلي غير منشور هنا.'));
 }
