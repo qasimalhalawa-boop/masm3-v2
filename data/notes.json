@@ -1,0 +1,90 @@
+[
+  {
+    "id": "note_p24_combining_vowel",
+    "chapter": "ch1",
+    "pdfPage": 24,
+    "titleAr": "ملاحظات بخط اليد — قواعد حرف الربط (Combining Vowel)",
+    "titleEn": "Handwritten Student Notes — Combining Vowel Rules",
+    "sourceType": "handwritten_note",
+    "items": [
+      {
+        "ar": "إذا كان حرف \"o\" يربط بين جذر (Root) ولاحقة (Suffix) وكان بداية اللاحقة حرف علة، فإنه يُحذف.",
+        "example": "gastr/o + -ic → gastric"
+      },
+      {
+        "ar": "إذا كان حرف \"o\" (Combining Vowel) يربط بين جذرين (R1 و R2)، فإنه لا يُحذف على كل الأحوال.",
+        "example": "gastr/o + enter/o + -itis → gastroenteritis"
+      },
+      {
+        "ar": "عند قراءة المصطلح الطبي نبدأ من النهاية (اللاحقة) ونعود إلى البداية.",
+        "example": "gastroenterology → study of stomach and intestines"
+      }
+    ]
+  },
+  {
+    "id": "note_p24_strokes",
+    "chapter": "ch1",
+    "pdfPage": 24,
+    "titleAr": "ملاحظات بخط اليد — أنواع الجلطات",
+    "titleEn": "Handwritten Student Notes — Types of Stroke",
+    "sourceType": "handwritten_note",
+    "items": [
+      {
+        "ar": "1. التسكير (نقص التروية)",
+        "example": "Ischemic"
+      },
+      {
+        "ar": "2. النزيف",
+        "example": "Hemorrhagic (written 'Hemorage' in note)"
+      }
+    ]
+  },
+  {
+    "id": "note_p70_directions",
+    "chapter": "ch2",
+    "pdfPage": 70,
+    "titleAr": "ملاحظات بخط اليد — مصطلحات الاتجاهات الإضافية",
+    "titleEn": "Handwritten Student Notes — Extra Directional Terms",
+    "sourceType": "handwritten_note",
+    "items": [
+      {
+        "ar": "قريب من الرأس (Cephalic) / بعيد عن الرأس (Caudal)",
+        "example": "cephalic / caudal"
+      },
+      {
+        "ar": "قريب (Proximal) / بعيد (Distal)",
+        "example": "proximal = close, distal = far"
+      }
+    ]
+  },
+  {
+    "id": "note_p169_icu",
+    "chapter": "ch4",
+    "pdfPage": 169,
+    "titleAr": "ملاحظة من الكتاب — وحدات العناية المركزة الأخرى (ص 169)",
+    "titleEn": "Textbook Box — Other Intensive Care Units (PDF p. 169)",
+    "sourceType": "textbook",
+    "items": [
+      {
+        "ar": "MICU (MIK-u)",
+        "example": "medical intensive care unit"
+      },
+      {
+        "ar": "MSICU (M-SIK-u)",
+        "example": "medical/surgical intensive care unit"
+      },
+      {
+        "ar": "PACU (PAK-U)",
+        "example": "post anesthesia care unit"
+      },
+      {
+        "ar": "PICU (PIK-u)",
+        "example": "pediatric or psychiatric intensive care unit"
+      },
+      {
+        "ar": "SICU (SIK-u)",
+        "example": "surgical intensive care unit"
+      }
+    ]
+  }
+]

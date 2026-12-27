@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ch1",
+    "titleAr": "الفصل الأول: البنية الأساسية للمصطلح",
+    "titleEn": "Chapter 1 – Basic Word Structure",
+    "pdfPages": "19–35",
+    "order": 1,
+    "icon": "blocks"
+  },
+  {
+    "id": "ch2",
+    "titleAr": "الفصل الثاني: تنظيم الجسم",
+    "titleEn": "Chapter 2 – Organization of the Body",
+    "pdfPages": "64–82",
+    "order": 2,
+    "icon": "body"
+  },
+  {
+    "id": "ch3",
+    "titleAr": "الفصل الثالث: اللواحق",
+    "titleEn": "Chapter 3 – Suffixes",
+    "pdfPages": "107–123",
+    "order": 3,
+    "icon": "suffix"
+  },
+  {
+    "id": "ch4",
+    "titleAr": "الفصل الرابع: البوادئ",
+    "titleEn": "Chapter 4 – Prefixes",
+    "pdfPages": "154–169",
+    "order": 4,
+    "icon": "prefix"
+  },
+  {
+    "id": "ch5",
+    "titleAr": "الفصل الخامس: الاختصاصات الطبية",
+    "titleEn": "Chapter 5 – Medical Specialists",
+    "pdfPages": "207–209",
+    "order": 5,
+    "icon": "stethoscope"
+  },
+  {
+    "id": "diagrams",
+    "titleAr": "الرسومات التشريحية الستة",
+    "titleEn": "Anatomical Diagrams",
+    "pdfPages": "245, 250, 255, 269, 279, 289",
+    "order": 6,
+    "icon": "anatomy"
+  },
+  {
+    "id": "abbr",
+    "titleAr": "الاختصارات الطبية الـ 75",
+    "titleEn": "Medical Abbreviations (75)",
+    "pdfPages": "334–341",
+    "order": 7,
+    "icon": "abbr"
+  }
+]

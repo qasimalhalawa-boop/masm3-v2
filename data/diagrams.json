@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "cardiovascular",
+    "pdfPage": 245,
+    "nameAr": "الجهاز القلبي الوعائي",
+    "nameEn": "Cardiovascular System",
+    "width": 602,
+    "height": 754,
+    "labeledImg": "assets/images/cardiovascular_labeled.png",
+    "unlabeledImg": "assets/images/cardiovascular_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Tissue capillaries",
+        "alternatives": [
+          "tissue capillaries",
+          "capillaries"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Smallest blood vessels in body tissues where gas and nutrient exchange occurs.",
+        "meaningAr": "الشعيرات الدموية في الأنسجة",
+        "audioId": "tissue_capillaries",
+        "badgeX": 47.5,
+        "badgeY": 98.0,
+        "targetX": 49.0,
+        "targetY": 88.0,
+        "hitRadius": 12
+      },
+      {
+        "num": 2,
+        "label": "Venules",
+        "alternatives": [
+          "venules",
+          "venule"
+        ],
+        "combiningForms": "venul/o",
+        "meaningEn": "Small veins collecting blood from capillaries.",
+        "meaningAr": "الوُريدات",
+        "audioId": "venules",
+        "badgeX": 20.5,
+        "badgeY": 94.0,
+        "targetX": 35.0,
+        "targetY": 88.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 3,
+        "label": "Veins",
+        "alternatives": [
+          "veins",
+          "vein"
+        ],
+        "combiningForms": "phleb/o, ven/o",
+        "meaningEn": "Blood vessels carrying oxygen-poor blood toward the heart.",
+        "meaningAr": "الأوردة",
+        "audioId": "veins",
+        "badgeX": 8.0,
+        "badgeY": 84.5,
+        "targetX": 24.0,
+        "targetY": 73.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 4,
+        "label": "Heart",
+        "alternatives": [
+          "heart"
+        ],
+        "combiningForms": "cardi/o, coron/o",
+        "meaningEn": "Muscular organ pumping blood through pulmonary and systemic circulations.",
+        "meaningAr": "القلب",
+        "audioId": "heart",
+        "badgeX": 12.0,
+        "badgeY": 41.2,
+        "targetX": 50.0,
+        "targetY": 48.0,
+        "hitRadius": 12
+      },
+      {
+        "num": 5,
+        "label": "Lung capillaries",
+        "alternatives": [
+          "lung capillaries"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Tiny blood vessels in the lungs where blood exchanges carbon dioxide for oxygen.",
+        "meaningAr": "الشعيرات الدموية الرئوية",
+        "audioId": "lung_capillaries",
+        "badgeX": 48.5,
+        "badgeY": 5.2,
+        "targetX": 49.0,
+        "targetY": 16.0,
+        "hitRadius": 12
+      },
+      {
+        "num": 6,
+        "label": "Aorta",
+        "alternatives": [
+          "aorta"
+        ],
+        "combiningForms": "aort/o",
+        "meaningEn": "Largest artery carrying oxygen-rich blood from the heart to the body.",
+        "meaningAr": "الشريان الأورطي (الأبهر)",
+        "audioId": "aorta",
+        "badgeX": 89.5,
+        "badgeY": 30.5,
+        "targetX": 60.0,
+        "targetY": 32.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 7,
+        "label": "Arteries",
+        "alternatives": [
+          "arteries",
+          "artery"
+        ],
+        "combiningForms": "arteri/o",
+        "meaningEn": "Blood vessels carrying oxygen-rich blood away from the heart.",
+        "meaningAr": "الشرايين",
+        "audioId": "arteries",
+        "badgeX": 93.5,
+        "badgeY": 84.5,
+        "targetX": 77.0,
+        "targetY": 65.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 8,
+        "label": "Arterioles",
+        "alternatives": [
+          "arterioles",
+          "arteriole"
+        ],
+        "combiningForms": "arteriol/o",
+        "meaningEn": "Small arteries leading into tissue capillaries.",
+        "meaningAr": "الشُرينات",
+        "audioId": "arterioles",
+        "badgeX": 80.5,
+        "badgeY": 94.0,
+        "targetX": 64.0,
+        "targetY": 88.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 9,
+        "label": "Right atrium",
+        "alternatives": [
+          "right atrium"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Upper right chamber of the heart receiving oxygen-poor blood.",
+        "meaningAr": "الأذين الأيمن",
+        "audioId": "right_atrium",
+        "badgeX": 40.0,
+        "badgeY": 48.8,
+        "targetX": 40.0,
+        "targetY": 48.8,
+        "hitRadius": 7
+      },
+      {
+        "num": 10,
+        "label": "Left atrium",
+        "alternatives": [
+          "left atrium"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Upper left chamber of the heart receiving oxygen-rich blood from the lungs.",
+        "meaningAr": "الأذين الأيسر",
+        "audioId": "left_atrium",
+        "badgeX": 57.5,
+        "badgeY": 41.8,
+        "targetX": 57.5,
+        "targetY": 41.8,
+        "hitRadius": 7
+      },
+      {
+        "num": 11,
+        "label": "Right ventricle",
+        "alternatives": [
+          "right ventricle"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Lower right chamber of the heart pumping blood to the lungs.",
+        "meaningAr": "البطين الأيمن",
+        "audioId": "right_ventricle",
+        "badgeX": 52.0,
+        "badgeY": 58.3,
+        "targetX": 52.0,
+        "targetY": 58.3,
+        "hitRadius": 8
+      },
+      {
+        "num": 12,
+        "label": "Left ventricle",
+        "alternatives": [
+          "left ventricle"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Lower left chamber of the heart pumping oxygen-rich blood into the aorta.",
+        "meaningAr": "البطين الأيسر",
+        "audioId": "left_ventricle",
+        "badgeX": 62.5,
+        "badgeY": 53.0,
+        "targetX": 62.5,
+        "targetY": 53.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 13,
+        "label": "Pulmonary circulation",
+        "alternatives": [
+          "pulmonary circulation"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Pathway of blood flow between the heart and lungs.",
+        "meaningAr": "الدورة الدموية الصغرى (الرئوية)",
+        "audioId": "pulmonary_circulation",
+        "badgeX": 47.5,
+        "badgeY": 26.6,
+        "targetX": 47.5,
+        "targetY": 26.6,
+        "hitRadius": 10
+      },
+      {
+        "num": 14,
+        "label": "Systemic circulation",
+        "alternatives": [
+          "systemic circulation"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Pathway of blood flow between the heart and the rest of the body.",
+        "meaningAr": "الدورة الدموية الكبرى (الجهازية)",
+        "audioId": "systemic_circulation",
+        "badgeX": 48.0,
+        "badgeY": 70.6,
+        "targetX": 48.0,
+        "targetY": 70.6,
+        "hitRadius": 10
+      }
+    ]
+  },
+  {
+    "id": "digestive",
+    "pdfPage": 250,
+    "nameAr": "الجهاز الهضمي",
+    "nameEn": "Digestive System",
+    "width": 568,
+    "height": 743,
+    "labeledImg": "assets/images/digestive_labeled.png",
+    "unlabeledImg": "assets/images/digestive_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Mouth",
+        "alternatives": [
+          "mouth"
+        ],
+        "combiningForms": "or/o, stomat/o",
+        "meaningEn": "Entry point of the digestive tract where food is chewed.",
+        "meaningAr": "الفم",
+        "audioId": "mouth",
+        "badgeX": 11.0,
+        "badgeY": 19.3,
+        "targetX": 45.0,
+        "targetY": 18.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 2,
+        "label": "Pharynx",
+        "alternatives": [
+          "pharynx"
+        ],
+        "combiningForms": "pharyng/o",
+        "meaningEn": "Throat; passageway for food from the mouth to the esophagus.",
+        "meaningAr": "البلعوم",
+        "audioId": "pharynx",
+        "badgeX": 82.0,
+        "badgeY": 19.0,
+        "targetX": 53.0,
+        "targetY": 18.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 3,
+        "label": "Esophagus",
+        "alternatives": [
+          "esophagus"
+        ],
+        "combiningForms": "esophag/o",
+        "meaningEn": "Muscular tube carrying food from the pharynx to the stomach.",
+        "meaningAr": "المريء",
+        "audioId": "esophagus",
+        "badgeX": 88.0,
+        "badgeY": 27.5,
+        "targetX": 56.0,
+        "targetY": 28.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 4,
+        "label": "Liver",
+        "alternatives": [
+          "liver"
+        ],
+        "combiningForms": "hepat/o",
+        "meaningEn": "Large organ producing bile and chemicals aiding digestion.",
+        "meaningAr": "الكبد",
+        "audioId": "liver",
+        "badgeX": 20.0,
+        "badgeY": 56.8,
+        "targetX": 44.0,
+        "targetY": 55.0,
+        "hitRadius": 11
+      },
+      {
+        "num": 5,
+        "label": "Stomach",
+        "alternatives": [
+          "stomach"
+        ],
+        "combiningForms": "gastr/o",
+        "meaningEn": "Muscular organ where food is broken down.",
+        "meaningAr": "المعدة",
+        "audioId": "stomach",
+        "badgeX": 88.0,
+        "badgeY": 59.0,
+        "targetX": 62.0,
+        "targetY": 58.0,
+        "hitRadius": 10
+      },
+      {
+        "num": 6,
+        "label": "Gallbladder",
+        "alternatives": [
+          "gallbladder"
+        ],
+        "combiningForms": "cholecyst/o",
+        "meaningEn": "Organ storing bile made by the liver.",
+        "meaningAr": "المرارة",
+        "audioId": "gallbladder",
+        "badgeX": 18.0,
+        "badgeY": 62.8,
+        "targetX": 43.0,
+        "targetY": 62.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 7,
+        "label": "Pancreas",
+        "alternatives": [
+          "pancreas"
+        ],
+        "combiningForms": "pancreat/o",
+        "meaningEn": "Gland secreting digestive enzymes and insulin.",
+        "meaningAr": "البنكرياس",
+        "audioId": "pancreas",
+        "badgeX": 88.5,
+        "badgeY": 65.5,
+        "targetX": 50.0,
+        "targetY": 64.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 8,
+        "label": "Duodenum",
+        "alternatives": [
+          "duodenum"
+        ],
+        "combiningForms": "duoden/o",
+        "meaningEn": "First part of the small intestine.",
+        "meaningAr": "الاثنا عشر",
+        "audioId": "duodenum",
+        "badgeX": 18.5,
+        "badgeY": 67.6,
+        "targetX": 44.5,
+        "targetY": 65.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 9,
+        "label": "Jejunum",
+        "alternatives": [
+          "jejunum"
+        ],
+        "combiningForms": "jejun/o",
+        "meaningEn": "Middle section of the small intestine.",
+        "meaningAr": "الصائم",
+        "audioId": "jejunum",
+        "badgeX": 88.0,
+        "badgeY": 70.5,
+        "targetX": 56.0,
+        "targetY": 70.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 10,
+        "label": "Colon",
+        "alternatives": [
+          "colon",
+          "large intestine"
+        ],
+        "combiningForms": "col/o, colon/o",
+        "meaningEn": "Large intestine absorbing water and passing waste to the rectum.",
+        "meaningAr": "القولون (الأمعاء الغليظة)",
+        "audioId": "colon",
+        "badgeX": 17.0,
+        "badgeY": 74.2,
+        "targetX": 41.0,
+        "targetY": 74.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 11,
+        "label": "Ileum",
+        "alternatives": [
+          "ileum"
+        ],
+        "combiningForms": "ile/o",
+        "meaningEn": "Final section of the small intestine absorbing nutrients.",
+        "meaningAr": "اللفائفي",
+        "audioId": "ileum",
+        "badgeX": 87.0,
+        "badgeY": 75.2,
+        "targetX": 57.0,
+        "targetY": 74.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 12,
+        "label": "Sigmoid colon",
+        "alternatives": [
+          "sigmoid colon"
+        ],
+        "combiningForms": "sigmoid/o",
+        "meaningEn": "Lower S-shaped portion of the colon leading to the rectum.",
+        "meaningAr": "القولون السيني",
+        "audioId": "sigmoid_colon",
+        "badgeX": 89.5,
+        "badgeY": 79.6,
+        "targetX": 61.0,
+        "targetY": 79.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 13,
+        "label": "Appendix",
+        "alternatives": [
+          "appendix"
+        ],
+        "combiningForms": "append/o, appendic/o",
+        "meaningEn": "Small pouch attached to the beginning of the colon.",
+        "meaningAr": "الزائدة الدودية",
+        "audioId": "appendix",
+        "badgeX": 15.0,
+        "badgeY": 84.0,
+        "targetX": 44.0,
+        "targetY": 81.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 14,
+        "label": "Rectum",
+        "alternatives": [
+          "rectum"
+        ],
+        "combiningForms": "rect/o, proct/o",
+        "meaningEn": "Terminal section of the large intestine before the anus.",
+        "meaningAr": "المستقيم",
+        "audioId": "rectum",
+        "badgeX": 89.5,
+        "badgeY": 87.2,
+        "targetX": 54.0,
+        "targetY": 86.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 15,
+        "label": "Anus",
+        "alternatives": [
+          "anus"
+        ],
+        "combiningForms": "an/o, proct/o",
+        "meaningEn": "External opening of the digestive tract.",
+        "meaningAr": "الشرج",
+        "audioId": "anus",
+        "badgeX": 89.5,
+        "badgeY": 92.6,
+        "targetX": 54.5,
+        "targetY": 91.5,
+        "hitRadius": 7
+      }
+    ]
+  },
+  {
+    "id": "endocrine",
+    "pdfPage": 255,
+    "nameAr": "جهاز الغدد الصماء",
+    "nameEn": "Endocrine System",
+    "width": 624,
+    "height": 719,
+    "labeledImg": "assets/images/endocrine_labeled.png",
+    "unlabeledImg": "assets/images/endocrine_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Pineal gland",
+        "alternatives": [
+          "pineal gland",
+          "pineal"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Small endocrine gland located in the brain.",
+        "meaningAr": "الغدة الصنوبرية",
+        "audioId": "pineal_gland",
+        "badgeX": 21.5,
+        "badgeY": 12.2,
+        "targetX": 47.5,
+        "targetY": 12.2,
+        "hitRadius": 7
+      },
+      {
+        "num": 2,
+        "label": "Pituitary gland",
+        "alternatives": [
+          "pituitary gland",
+          "pituitary"
+        ],
+        "combiningForms": "hypophys/o, pituitar/o",
+        "meaningEn": "Master endocrine gland at the base of the brain.",
+        "meaningAr": "الغدة النخامية",
+        "audioId": "pituitary_gland",
+        "badgeX": 86.0,
+        "badgeY": 14.5,
+        "targetX": 53.5,
+        "targetY": 14.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 3,
+        "label": "Parathyroid glands",
+        "alternatives": [
+          "parathyroid glands",
+          "parathyroid gland",
+          "parathyroids"
+        ],
+        "combiningForms": "parathyroid/o",
+        "meaningEn": "Four small glands on the posterior of the thyroid gland.",
+        "meaningAr": "الغدد جارات الدرقية",
+        "audioId": "parathyroid_glands",
+        "badgeX": 14.5,
+        "badgeY": 29.5,
+        "targetX": 49.5,
+        "targetY": 29.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 4,
+        "label": "Thyroid gland",
+        "alternatives": [
+          "thyroid gland",
+          "thyroid"
+        ],
+        "combiningForms": "thyroaden/o, thyroid/o",
+        "meaningEn": "Endocrine gland in the neck secreting thyroid hormone.",
+        "meaningAr": "الغدة الدرقية",
+        "audioId": "thyroid_gland",
+        "badgeX": 86.0,
+        "badgeY": 30.2,
+        "targetX": 51.0,
+        "targetY": 30.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 5,
+        "label": "Adrenal glands",
+        "alternatives": [
+          "adrenal glands",
+          "adrenal gland",
+          "adrenals"
+        ],
+        "combiningForms": "adren/o, adrenal/o",
+        "meaningEn": "Endocrine glands situated above each kidney.",
+        "meaningAr": "الغدد الكظرية",
+        "audioId": "adrenal_glands",
+        "badgeX": 10.5,
+        "badgeY": 46.4,
+        "targetX": 44.0,
+        "targetY": 51.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 6,
+        "label": "Pancreas",
+        "alternatives": [
+          "pancreas"
+        ],
+        "combiningForms": "pancreat/o",
+        "meaningEn": "Endocrine and exocrine gland secreting insulin into the bloodstream.",
+        "meaningAr": "البنكرياس",
+        "audioId": "pancreas",
+        "badgeX": 11.5,
+        "badgeY": 64.2,
+        "targetX": 49.0,
+        "targetY": 59.0,
+        "hitRadius": 9
+      },
+      {
+        "num": 7,
+        "label": "Ovaries",
+        "alternatives": [
+          "ovaries",
+          "ovary"
+        ],
+        "combiningForms": "oophor/o, ovari/o",
+        "meaningEn": "Female endocrine organs producing eggs and sex hormones.",
+        "meaningAr": "المبيضان",
+        "audioId": "ovaries",
+        "badgeX": 17.5,
+        "badgeY": 82.8,
+        "targetX": 43.5,
+        "targetY": 78.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 8,
+        "label": "Testes",
+        "alternatives": [
+          "testes",
+          "testis",
+          "testicles"
+        ],
+        "combiningForms": "orch/o, orchi/o, orchid/o",
+        "meaningEn": "Male endocrine organs producing sperm and testosterone.",
+        "meaningAr": "الخصيتان",
+        "audioId": "testes",
+        "badgeX": 86.0,
+        "badgeY": 96.8,
+        "targetX": 70.0,
+        "targetY": 85.0,
+        "hitRadius": 9
+      }
+    ]
+  },
+  {
+    "id": "skeletal",
+    "pdfPage": 269,
+    "nameAr": "الهيكل العظمي",
+    "nameEn": "Skeletal System",
+    "width": 531,
+    "height": 832,
+    "labeledImg": "assets/images/skeletal_labeled.png",
+    "unlabeledImg": "assets/images/skeletal_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Cranium",
+        "alternatives": [
+          "cranium",
+          "skull"
+        ],
+        "combiningForms": "crani/o",
+        "meaningEn": "Skull protecting the brain.",
+        "meaningAr": "الجمجمة",
+        "audioId": "cranium",
+        "badgeX": 82.5,
+        "badgeY": 3.8,
+        "targetX": 49.0,
+        "targetY": 4.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 2,
+        "label": "Cervical vertebra",
+        "alternatives": [
+          "cervical vertebra",
+          "cervical vertebrae"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Neck vertebrae (C1–C7).",
+        "meaningAr": "فقرة عنقية",
+        "audioId": "cervical_vertebra",
+        "badgeX": 85.0,
+        "badgeY": 9.4,
+        "targetX": 49.5,
+        "targetY": 14.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 3,
+        "label": "Clavicle",
+        "alternatives": [
+          "clavicle",
+          "collarbone"
+        ],
+        "combiningForms": "clavicul/o",
+        "meaningEn": "Collarbone.",
+        "meaningAr": "الترقوة",
+        "audioId": "clavicle",
+        "badgeX": 84.0,
+        "badgeY": 14.8,
+        "targetX": 56.0,
+        "targetY": 17.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 4,
+        "label": "Scapula",
+        "alternatives": [
+          "scapula",
+          "shoulder blade"
+        ],
+        "combiningForms": "scapul/o",
+        "meaningEn": "Shoulder blade.",
+        "meaningAr": "لوح الكتف",
+        "audioId": "scapula",
+        "badgeX": 84.0,
+        "badgeY": 20.8,
+        "targetX": 62.5,
+        "targetY": 20.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 5,
+        "label": "Ribs",
+        "alternatives": [
+          "ribs",
+          "rib"
+        ],
+        "combiningForms": "cost/o",
+        "meaningEn": "Curved bones forming the rib cage.",
+        "meaningAr": "الأضلاع",
+        "audioId": "ribs",
+        "badgeX": 83.0,
+        "badgeY": 25.5,
+        "targetX": 58.0,
+        "targetY": 24.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 6,
+        "label": "Thoracic vertebra",
+        "alternatives": [
+          "thoracic vertebra",
+          "thoracic vertebrae"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Chest vertebrae (T1–T12).",
+        "meaningAr": "فقرة صدرية",
+        "audioId": "thoracic_vertebra",
+        "badgeX": 86.0,
+        "badgeY": 29.7,
+        "targetX": 50.0,
+        "targetY": 28.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 7,
+        "label": "Humerus",
+        "alternatives": [
+          "humerus"
+        ],
+        "combiningForms": "humer/o",
+        "meaningEn": "Upper arm bone.",
+        "meaningAr": "عظم العضد",
+        "audioId": "humerus",
+        "badgeX": 84.5,
+        "badgeY": 33.4,
+        "targetX": 65.5,
+        "targetY": 32.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 8,
+        "label": "Ulna",
+        "alternatives": [
+          "ulna"
+        ],
+        "combiningForms": "uln/o",
+        "meaningEn": "Medial forearm bone.",
+        "meaningAr": "عظم الزند",
+        "audioId": "ulna",
+        "badgeX": 82.5,
+        "badgeY": 37.8,
+        "targetX": 68.5,
+        "targetY": 41.5,
+        "hitRadius": 5
+      },
+      {
+        "num": 9,
+        "label": "Radius",
+        "alternatives": [
+          "radius"
+        ],
+        "combiningForms": "radi/o",
+        "meaningEn": "Lateral forearm bone.",
+        "meaningAr": "عظم الكعبرة",
+        "audioId": "radius",
+        "badgeX": 83.5,
+        "badgeY": 42.2,
+        "targetX": 71.0,
+        "targetY": 42.0,
+        "hitRadius": 5
+      },
+      {
+        "num": 10,
+        "label": "Sacrum",
+        "alternatives": [
+          "sacrum"
+        ],
+        "combiningForms": "sacr/o",
+        "meaningEn": "Triangular bone of five fused vertebrae in the lower back.",
+        "meaningAr": "عظم العجز",
+        "audioId": "sacrum",
+        "badgeX": 83.5,
+        "badgeY": 46.2,
+        "targetX": 49.5,
+        "targetY": 43.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 11,
+        "label": "Carpals",
+        "alternatives": [
+          "carpals",
+          "carpal"
+        ],
+        "combiningForms": "carp/o",
+        "meaningEn": "Wrist bones.",
+        "meaningAr": "عظام الرسغ",
+        "audioId": "carpals",
+        "badgeX": 88.0,
+        "badgeY": 50.5,
+        "targetX": 73.0,
+        "targetY": 49.5,
+        "hitRadius": 5
+      },
+      {
+        "num": 12,
+        "label": "Phalanges",
+        "alternatives": [
+          "phalanges",
+          "phalanx"
+        ],
+        "combiningForms": "phalang/o",
+        "meaningEn": "Finger and toe bones.",
+        "meaningAr": "السُّلاميات (عظام الأصابع)",
+        "audioId": "phalanges",
+        "badgeX": 86.0,
+        "badgeY": 58.8,
+        "targetX": 76.0,
+        "targetY": 55.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 13,
+        "label": "Metacarpals",
+        "alternatives": [
+          "metacarpals",
+          "metacarpal"
+        ],
+        "combiningForms": "metacarp/o",
+        "meaningEn": "Hand bones between carpals and phalanges.",
+        "meaningAr": "عظام مشط اليد",
+        "audioId": "metacarpals",
+        "badgeX": 78.5,
+        "badgeY": 63.5,
+        "targetX": 73.5,
+        "targetY": 52.0,
+        "hitRadius": 5
+      },
+      {
+        "num": 14,
+        "label": "Sternum",
+        "alternatives": [
+          "sternum",
+          "breastbone"
+        ],
+        "combiningForms": "stern/o",
+        "meaningEn": "Breastbone.",
+        "meaningAr": "عظم القص",
+        "audioId": "sternum",
+        "badgeX": 14.5,
+        "badgeY": 24.5,
+        "targetX": 49.0,
+        "targetY": 23.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 15,
+        "label": "Xiphoid process",
+        "alternatives": [
+          "xiphoid process"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Lower pointed tip of the sternum.",
+        "meaningAr": "الناتئ الرهابي",
+        "audioId": "xiphoid_process",
+        "badgeX": 10.5,
+        "badgeY": 29.6,
+        "targetX": 49.0,
+        "targetY": 28.5,
+        "hitRadius": 5
+      },
+      {
+        "num": 16,
+        "label": "Lumbar vertebra",
+        "alternatives": [
+          "lumbar vertebra",
+          "lumbar vertebrae"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Lower back vertebrae (L1–L5).",
+        "meaningAr": "فقرة قطنية",
+        "audioId": "lumbar_vertebra",
+        "badgeX": 13.5,
+        "badgeY": 34.6,
+        "targetX": 49.0,
+        "targetY": 35.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 17,
+        "label": "Pelvis",
+        "alternatives": [
+          "pelvis"
+        ],
+        "combiningForms": "pelv/o",
+        "meaningEn": "Hip bone assembly formed by ilium, pubis, and ischium.",
+        "meaningAr": "الحوض",
+        "audioId": "pelvis",
+        "badgeX": 5.0,
+        "badgeY": 44.5,
+        "targetX": 49.5,
+        "targetY": 45.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 18,
+        "label": "Ilium",
+        "alternatives": [
+          "ilium"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Upper broad portion of the pelvic bone.",
+        "meaningAr": "عظم الحرقفة",
+        "audioId": "ilium",
+        "badgeX": 19.0,
+        "badgeY": 41.8,
+        "targetX": 41.0,
+        "targetY": 41.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 19,
+        "label": "Pubis",
+        "alternatives": [
+          "pubis"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Anterior lower portion of the pelvic bone.",
+        "meaningAr": "عظم العانة",
+        "audioId": "pubis",
+        "badgeX": 18.8,
+        "badgeY": 44.2,
+        "targetX": 46.5,
+        "targetY": 47.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 20,
+        "label": "Ischium",
+        "alternatives": [
+          "ischium"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Posterior lower portion of the pelvic bone.",
+        "meaningAr": "عظم الإسك",
+        "audioId": "ischium",
+        "badgeX": 17.8,
+        "badgeY": 47.8,
+        "targetX": 43.0,
+        "targetY": 49.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 21,
+        "label": "Femur",
+        "alternatives": [
+          "femur",
+          "thigh bone"
+        ],
+        "combiningForms": "femor/o",
+        "meaningEn": "Thigh bone.",
+        "meaningAr": "عظم الفخذ",
+        "audioId": "femur",
+        "badgeX": 16.8,
+        "badgeY": 62.5,
+        "targetX": 41.0,
+        "targetY": 61.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 22,
+        "label": "Patella",
+        "alternatives": [
+          "patella",
+          "kneecap"
+        ],
+        "combiningForms": "patell/o",
+        "meaningEn": "Kneecap.",
+        "meaningAr": "الرضفة (صابونة الركبة)",
+        "audioId": "patella",
+        "badgeX": 16.8,
+        "badgeY": 69.0,
+        "targetX": 41.5,
+        "targetY": 68.5,
+        "hitRadius": 6
+      },
+      {
+        "num": 23,
+        "label": "Tibia",
+        "alternatives": [
+          "tibia",
+          "shin bone"
+        ],
+        "combiningForms": "tibi/o",
+        "meaningEn": "Shin bone (larger medial lower leg bone).",
+        "meaningAr": "عظم الظنبوب (الساق)",
+        "audioId": "tibia",
+        "badgeX": 17.0,
+        "badgeY": 76.8,
+        "targetX": 42.5,
+        "targetY": 77.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 24,
+        "label": "Fibula",
+        "alternatives": [
+          "fibula"
+        ],
+        "combiningForms": "fibul/o, perone/o",
+        "meaningEn": "Slender lateral lower leg bone.",
+        "meaningAr": "عظم الشظية",
+        "audioId": "fibula",
+        "badgeX": 12.0,
+        "badgeY": 83.6,
+        "targetX": 38.5,
+        "targetY": 81.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 25,
+        "label": "Medial malleolus",
+        "alternatives": [
+          "medial malleolus"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Inner bony prominence of the ankle (distal tibia).",
+        "meaningAr": "الكعب الأنسي",
+        "audioId": "medial_malleolus",
+        "badgeX": 77.0,
+        "badgeY": 88.2,
+        "targetX": 54.0,
+        "targetY": 90.0,
+        "hitRadius": 5
+      },
+      {
+        "num": 26,
+        "label": "Tarsals",
+        "alternatives": [
+          "tarsals",
+          "tarsal"
+        ],
+        "combiningForms": "tars/o",
+        "meaningEn": "Ankle bones.",
+        "meaningAr": "عظام رُسغ القدم (الكاحل)",
+        "audioId": "tarsals",
+        "badgeX": 22.5,
+        "badgeY": 91.0,
+        "targetX": 42.5,
+        "targetY": 92.5,
+        "hitRadius": 5
+      },
+      {
+        "num": 27,
+        "label": "Metatarsals",
+        "alternatives": [
+          "metatarsals",
+          "metatarsal"
+        ],
+        "combiningForms": "metatars/o",
+        "meaningEn": "Foot bones between tarsals and phalanges.",
+        "meaningAr": "عظام مشط القدم",
+        "audioId": "metatarsals",
+        "badgeX": 21.0,
+        "badgeY": 95.2,
+        "targetX": 41.0,
+        "targetY": 95.5,
+        "hitRadius": 5
+      }
+    ]
+  },
+  {
+    "id": "respiratory",
+    "pdfPage": 279,
+    "nameAr": "الجهاز التنفسي",
+    "nameEn": "Respiratory System",
+    "width": 663,
+    "height": 730,
+    "labeledImg": "assets/images/respiratory_labeled.png",
+    "unlabeledImg": "assets/images/respiratory_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Nose",
+        "alternatives": [
+          "nose"
+        ],
+        "combiningForms": "nas/o, rhin/o",
+        "meaningEn": "Entry point for inhaled air.",
+        "meaningAr": "الأنف",
+        "audioId": "nose",
+        "badgeX": 23.0,
+        "badgeY": 20.2,
+        "targetX": 36.5,
+        "targetY": 20.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 2,
+        "label": "Pharynx",
+        "alternatives": [
+          "pharynx",
+          "throat"
+        ],
+        "combiningForms": "pharyng/o",
+        "meaningEn": "Throat passageway for air and food.",
+        "meaningAr": "البلعوم",
+        "audioId": "pharynx",
+        "badgeX": 23.0,
+        "badgeY": 26.8,
+        "targetX": 51.5,
+        "targetY": 27.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 3,
+        "label": "Larynx",
+        "alternatives": [
+          "larynx",
+          "voice box"
+        ],
+        "combiningForms": "laryng/o",
+        "meaningEn": "Voice box.",
+        "meaningAr": "الحنجرة",
+        "audioId": "larynx",
+        "badgeX": 16.5,
+        "badgeY": 39.6,
+        "targetX": 49.5,
+        "targetY": 35.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 4,
+        "label": "Pleura",
+        "alternatives": [
+          "pleura"
+        ],
+        "combiningForms": "pleur/o",
+        "meaningEn": "Double membrane surrounding each lung.",
+        "meaningAr": "غشاء الجَنب",
+        "audioId": "pleura",
+        "badgeX": 17.0,
+        "badgeY": 47.8,
+        "targetX": 34.0,
+        "targetY": 47.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 5,
+        "label": "Pleural space",
+        "alternatives": [
+          "pleural space",
+          "pleural cavity"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Space between pleural membranes.",
+        "meaningAr": "التجويف الجنبي",
+        "audioId": "pleural_space",
+        "badgeX": 15.0,
+        "badgeY": 52.6,
+        "targetX": 33.5,
+        "targetY": 52.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 6,
+        "label": "Lung",
+        "alternatives": [
+          "lung",
+          "lungs"
+        ],
+        "combiningForms": "pneumon/o, pulmon/o",
+        "meaningEn": "Main respiratory organ for gas exchange.",
+        "meaningAr": "الرئة",
+        "audioId": "lung",
+        "badgeX": 12.0,
+        "badgeY": 57.0,
+        "targetX": 42.0,
+        "targetY": 55.0,
+        "hitRadius": 10
+      },
+      {
+        "num": 7,
+        "label": "Bronchiole",
+        "alternatives": [
+          "bronchiole",
+          "bronchioles"
+        ],
+        "combiningForms": "bronchiol/o",
+        "meaningEn": "Small airway branch leading to alveoli.",
+        "meaningAr": "القصيبة الهوائية",
+        "audioId": "bronchiole",
+        "badgeX": 15.5,
+        "badgeY": 64.8,
+        "targetX": 41.0,
+        "targetY": 60.0,
+        "hitRadius": 7
+      },
+      {
+        "num": 8,
+        "label": "Diaphragm",
+        "alternatives": [
+          "diaphragm"
+        ],
+        "combiningForms": "phren/o",
+        "meaningEn": "Muscular partition separating thoracic and abdominal cavities.",
+        "meaningAr": "الحجاب الحاجز",
+        "audioId": "diaphragm",
+        "badgeX": 15.5,
+        "badgeY": 78.2,
+        "targetX": 42.0,
+        "targetY": 72.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 9,
+        "label": "Adenoids",
+        "alternatives": [
+          "adenoids",
+          "adenoid"
+        ],
+        "combiningForms": "adenoid/o",
+        "meaningEn": "Lymphoid tissue in the upper throat behind the nose.",
+        "meaningAr": "اللحميات (الناميات الأنفية)",
+        "audioId": "adenoids",
+        "badgeX": 77.0,
+        "badgeY": 16.2,
+        "targetX": 52.0,
+        "targetY": 21.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 10,
+        "label": "Tonsils",
+        "alternatives": [
+          "tonsils",
+          "tonsil"
+        ],
+        "combiningForms": "tonsill/o",
+        "meaningEn": "Lymphoid tissue on either side of the throat.",
+        "meaningAr": "اللوزتان",
+        "audioId": "tonsils",
+        "badgeX": 76.5,
+        "badgeY": 25.2,
+        "targetX": 50.5,
+        "targetY": 25.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 11,
+        "label": "Epiglottis",
+        "alternatives": [
+          "epiglottis"
+        ],
+        "combiningForms": "epiglott/o",
+        "meaningEn": "Cartilage flap covering the larynx during swallowing.",
+        "meaningAr": "لسان المزمار",
+        "audioId": "epiglottis",
+        "badgeX": 77.0,
+        "badgeY": 30.8,
+        "targetX": 50.5,
+        "targetY": 29.0,
+        "hitRadius": 6
+      },
+      {
+        "num": 12,
+        "label": "Trachea",
+        "alternatives": [
+          "trachea",
+          "windpipe"
+        ],
+        "combiningForms": "trache/o",
+        "meaningEn": "Windpipe.",
+        "meaningAr": "القصبة الهوائية",
+        "audioId": "trachea",
+        "badgeX": 86.0,
+        "badgeY": 38.2,
+        "targetX": 51.5,
+        "targetY": 38.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 13,
+        "label": "Bronchial tubes",
+        "alternatives": [
+          "bronchial tubes",
+          "bronchi",
+          "bronchial tube"
+        ],
+        "combiningForms": "bronch/o",
+        "meaningEn": "Airway tubes carrying air into the lungs.",
+        "meaningAr": "الشعب الهوائية",
+        "audioId": "bronchial_tubes",
+        "badgeX": 90.0,
+        "badgeY": 55.8,
+        "targetX": 52.5,
+        "targetY": 51.5,
+        "hitRadius": 8
+      },
+      {
+        "num": 14,
+        "label": "Alveoli or air sacs",
+        "alternatives": [
+          "alveoli or air sacs",
+          "alveoli",
+          "air sacs",
+          "alveolus"
+        ],
+        "combiningForms": "alveol/o",
+        "meaningEn": "Tiny air sacs where oxygen enters blood and carbon dioxide leaves.",
+        "meaningAr": "الحويصلات الهوائية",
+        "audioId": "alveoli_or_air_sacs",
+        "badgeX": 80.5,
+        "badgeY": 92.2,
+        "targetX": 62.0,
+        "targetY": 82.0,
+        "hitRadius": 10
+      }
+    ]
+  },
+  {
+    "id": "urinary",
+    "pdfPage": 289,
+    "nameAr": "الجهاز البولي (الأنثوي)",
+    "nameEn": "Urinary System (Female Urinary Tract)",
+    "width": 622,
+    "height": 554,
+    "labeledImg": "assets/images/urinary_labeled.png",
+    "unlabeledImg": "assets/images/urinary_unlabeled.png",
+    "items": [
+      {
+        "num": 1,
+        "label": "Adrenal gland",
+        "alternatives": [
+          "adrenal gland",
+          "adrenal glands",
+          "adrenal"
+        ],
+        "combiningForms": "",
+        "meaningEn": "Gland sitting on top of each kidney.",
+        "meaningAr": "الغدة الكظرية",
+        "audioId": "adrenal_gland",
+        "badgeX": 93.5,
+        "badgeY": 15.0,
+        "targetX": 50.0,
+        "targetY": 17.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 2,
+        "label": "Kidney",
+        "alternatives": [
+          "kidney",
+          "kidneys"
+        ],
+        "combiningForms": "nephr/o, ren/o",
+        "meaningEn": "Bean-shaped organ filtering blood to form urine.",
+        "meaningAr": "الكلية",
+        "audioId": "kidney",
+        "badgeX": 91.0,
+        "badgeY": 29.8,
+        "targetX": 56.0,
+        "targetY": 26.5,
+        "hitRadius": 9
+      },
+      {
+        "num": 3,
+        "label": "Renal pelvis",
+        "alternatives": [
+          "renal pelvis"
+        ],
+        "combiningForms": "pyel/o",
+        "meaningEn": "Central collecting section of the kidney.",
+        "meaningAr": "حوض الكلية",
+        "audioId": "renal_pelvis",
+        "badgeX": 88.0,
+        "badgeY": 47.0,
+        "targetX": 51.5,
+        "targetY": 28.5,
+        "hitRadius": 7
+      },
+      {
+        "num": 4,
+        "label": "Ureters",
+        "alternatives": [
+          "ureters",
+          "ureter"
+        ],
+        "combiningForms": "ureter/o",
+        "meaningEn": "Tubes carrying urine from each kidney to the urinary bladder.",
+        "meaningAr": "الحالبان",
+        "audioId": "ureters",
+        "badgeX": 4.8,
+        "badgeY": 46.8,
+        "targetX": 32.5,
+        "targetY": 49.0,
+        "hitRadius": 8
+      },
+      {
+        "num": 5,
+        "label": "Urinary bladder",
+        "alternatives": [
+          "urinary bladder",
+          "bladder"
+        ],
+        "combiningForms": "cyst/o, vesic/o",
+        "meaningEn": "Hollow organ storing urine.",
+        "meaningAr": "المثانة البولية",
+        "audioId": "urinary_bladder",
+        "badgeX": 89.0,
+        "badgeY": 78.6,
+        "targetX": 43.0,
+        "targetY": 81.0,
+        "hitRadius": 10
+      },
+      {
+        "num": 6,
+        "label": "Urethra",
+        "alternatives": [
+          "urethra"
+        ],
+        "combiningForms": "urethr/o",
+        "meaningEn": "Tube releasing urine from the bladder to outside the body.",
+        "meaningAr": "الإحليل",
+        "audioId": "urethra",
+        "badgeX": 85.8,
+        "badgeY": 96.8,
+        "targetX": 42.5,
+        "targetY": 90.0,
+        "hitRadius": 7
+      }
+    ]
+  }
+]
